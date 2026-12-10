@@ -27,9 +27,9 @@ jobs:
         ]
     steps:
       - name: Checkout code
-        uses: actions/checkout@f43a0e5ff2bd294095638e18286ca9a3d1956744 # ratchet:actions/checkout@v3
+        uses: actions/checkout@v3.6.0
       - name: Init Hermit
-        uses: cashapp/activate-hermit@8b06fc4d5d6244e2dda86b9fedcfd10510f03483 # v1.1.6
+        uses: cashapp/activate-hermit@v1.1.6
       - name: Update make (macos only)
         if: runner.os == 'macOS'
         run: |
