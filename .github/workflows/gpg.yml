@@ -10,7 +10,7 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     steps:
       - name: Checkout code
-        uses: actions/checkout@ee0669bd1cc54295c223e0bb666b733df41de1c5 # ratchet:actions/checkout@v2
+        uses: actions/checkout@v2.7.0
       - name: Init Hermit
         run: ./bin/hermit env --raw >> $GITHUB_ENV
       - name: Update make (macos only)
@@ -22,7 +22,7 @@ jobs:
       - name: Build
         run: cd gpg && make
       - name: Upload Release
-        uses: ncipollo/release-action@440c8c1cb0ed28b9f43e4d1d670870f059653174 # ratchet:ncipollo/release-action@v1
+        uses: ncipollo/release-action@v1.16.0
         with:
           tag: gpg
           allowUpdates: true
